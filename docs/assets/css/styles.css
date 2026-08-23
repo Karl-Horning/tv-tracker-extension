@@ -333,10 +333,10 @@ a:hover {
 .screenshot-frame {
     width: 340px;
     max-width: 100%;
-    border-radius: 26px;
-    box-shadow: 0 30px 70px var(--shadow-strong);
+    border-radius: 12px;
+    box-shadow: 0 20px 50px var(--shadow-strong);
     overflow: hidden;
-    border: 9px solid var(--icon-bg);
+    border: 1.5px solid var(--divider);
     background: var(--panel);
     position: relative;
     /* Safari sometimes fails to clip a child to overflow:hidden + border-radius
@@ -364,7 +364,7 @@ a:hover {
     display: block;
     width: 100%;
     height: auto;
-    border-radius: 17px;
+    border-radius: 10px;
 }
 
 /* === Features ============================================================ */
