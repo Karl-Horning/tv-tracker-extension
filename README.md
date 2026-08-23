@@ -10,6 +10,7 @@ A browser extension for tracking TV shows. See when each show last aired and whe
 
 <a href="https://chromewebstore.google.com/detail/tv-tracker/pfadihbpjelibobconkadcpfljgjpelp"><img src="docs/assets/store-badges/chrome.svg" alt="Available for Google Chrome" width="190"></a>
 <a href="https://microsoftedge.microsoft.com/addons/detail/tv-tracker/mdeanpnjihfdlpfmoepfjfbkdkdkcpjf"><img src="docs/assets/store-badges/edge.svg" alt="Available for Microsoft Edge" width="190"></a>
+<a href="https://addons.mozilla.org/en-GB/firefox/addon/tv-tracker/"><img src="docs/assets/store-badges/firefox.svg" alt="Available for Mozilla Firefox" width="190"></a>
 
 ## Features
 
