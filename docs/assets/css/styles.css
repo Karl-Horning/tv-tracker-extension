@@ -171,6 +171,12 @@ a:hover {
     font-family: inherit;
 }
 
+.btn-icon {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
 /* Fixed colours, not --blue: that token lightens in dark mode. */
 .btn-primary {
     background: #2456c4;
